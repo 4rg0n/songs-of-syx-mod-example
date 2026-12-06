@@ -117,12 +117,15 @@ Mod Name
 ## Supporting multiple game versions
 
 If you want to, you can have multiple `Vxx` folders in your mod, for supporting multiple game versions.
+Since version 71.92, it is possible to add minor versions `Vxx_xx` after a `_` as folder names.
+This is useful if you want to support an unstable beta version of the game.
 
 ```
 Mod Name
 ├── V68
 ├── V69
-└── V71            
+├── V71
+└── V71_92
 ```
 
 # Mod Locations

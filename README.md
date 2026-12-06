@@ -1,4 +1,4 @@
-# Songs of Syx Modding Guide and Template for V71
+# Songs of Syx Modding Guide and Template for V71.44
 
 This project is intended for people who want to start modding for the game [Songs of Syx](https://store.steampowered.com/app/1162750/Songs_of_Syx/).
 It contains [documentation](doc/README) on general modding techniques and serves as a starting point if you want to create code mods.
@@ -229,8 +229,10 @@ See [doc/index.md](doc/README).
 ## Other Modding Resources
 
 * [Discord](https://discord.com/eacfCuE)
+* [Syx Modding Handbook](https://bendigeidfran.github.io/Syx-Modding-Handbook/)
+* [Syx Toolkit](https://github.com/Bendigeidfran/Syx-Toolkit-Source/releases)
+* [Syx Portrait Previewer](https://bendigeidfran.github.io/Syx-Portrait-Previewer/)
 * [Creating a World Template](https://docs.google.com/document/u/0/d/1dNYN1JvYSVlvEdZ81KyEVwvNRsJGDP-_Xtjk96CWlbs/mobilebasic)
-* [Make a mod](doc/res/MAKE_A_MOD.txt) (OUTDATED)
 * [Script Modding](https://docs.google.com/document/d/1FVOtfr3Y-cxH2Gw-i-OqW3Vbp0MPJp0xSyQ80UoCABE/edit) (OUTDATED)
 * [Modding Guide](https://drive.google.com/file/d/1_OesG68HtJ4CwyHK7M72hQDOaCjeqgqT/view) (OUTDATED)
 
