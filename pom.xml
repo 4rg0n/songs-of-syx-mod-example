@@ -330,7 +330,7 @@
                             <version>${game.version.major}.${game.version.minor}</version>
                             <packaging>jar</packaging>
                             <classifier>sources</classifier>
-                            <file>${game.install.directory}/info/${game.jar.source.name}</file>
+                            <file>${game.install.directory}/info/source/${game.jar.source.name}</file>
                             <generatePom>false</generatePom>
                         </configuration>
                     </execution>
