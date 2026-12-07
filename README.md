@@ -29,6 +29,8 @@ You will need a **Java 21 JDK** for developing.
 * [Mod SDK (Optional)](#mod-sdk-optional)
   * [Code](https://github.com/4rg0n/songs-of-syx-mod-more-options/tree/main/mod-sdk)
   * [Documentation](https://github.com/4rg0n/songs-of-syx-mod-more-options/tree/main/mod-sdk/src/main/java/com/github/argon/sos/mod/sdk#mod-sdk)
+* [Polyphon (Optional)](#polyphon-optional)
+  * [Documentation](https://polyphon-docs.vercel.app/)
 * [Init Config Files Documentation](doc/config/README.md)
   * [General](doc/config/general.md)
   * [Animals](doc/config/animal.md)
@@ -141,6 +143,8 @@ Polyphon runs every mod's handlers in one ordered chain, and contains each of th
 To enable it, you have to enable the `polyphon` maven profile.
 
 :information_source: Be sure to add the [Polyphon](https://steamcommunity.com/sharedfiles/filedetails/?id=3777203913) as dependency to your mod in the Steam Workshop.
+
+See [Polyphon Documentation](https://polyphon-docs.vercel.app/)
 
 ## Start making your own mod
 
