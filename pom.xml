@@ -136,7 +136,7 @@
            * Maven is then able to find and resolve the new Songs of Syx code
         -->
         <game.version.major>71</game.version.major>
-        <game.version.minor>44</game.version.minor>
+        <game.version.minor>92</game.version.minor>
 
         <!-- Build settings -->
         <game.version.directory>V${game.version.major}</game.version.directory>
