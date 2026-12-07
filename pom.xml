@@ -62,6 +62,17 @@
             </dependencies>
         </profile>
         <profile>
+            <id>polyphon</id>
+            <dependencies>
+                <dependency>
+                    <groupId>io.github.vizardalpha</groupId>
+                    <artifactId>polyphon-api</artifactId>
+                    <version>${polyphon.version}</version>
+                    <scope>provided</scope>
+                </dependency>
+            </dependencies>
+        </profile>
+        <profile>
             <id>mods-uploader</id>
             <build>
                 <plugins>
@@ -161,6 +172,8 @@
         <lombok.version>1.18.46</lombok.version>
         <!-- Mod SDK (this only applies when "mod-sdk" profile is enabled) -->
         <mod.sdk.version>0.1.5</mod.sdk.version>
+        <!-- Polyphon mixin engine (this only applies when "polyphon" profile is enabled) -->
+        <polyphon.version>0.4.0</polyphon.version>
 
         <!-- Build plugin versions -->
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>

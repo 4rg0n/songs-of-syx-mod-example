@@ -130,6 +130,18 @@ Here you can find the [code](https://github.com/4rg0n/songs-of-syx-mod-more-opti
 
 See [Mod SDK Setup](doc/howto/mod_sdk_setup.md)
 
+## Polyphon (Optional)
+
+A game-agnostic mixin engine for the JVM, in the spirit of [Harmony](https://github.com/pardeike/Harmony) (.NET) and [SpongePowered](https://github.com/SpongePowered/Mixin) Mixin.
+
+Polyphon lets any number of independent mods inject code into the same methods of a host application without conflicting. 
+Classpath shadowing and whole-class replacement keep a single silent winner; 
+Polyphon runs every mod's handlers in one ordered chain, and contains each of them so a faulty mod never breaks the others or the host.
+
+To enable it, you have to enable the `polyphon` maven profile.
+
+:information_source: Be sure to add the [Polyphon](https://steamcommunity.com/sharedfiles/filedetails/?id=3777203913) as dependency to your mod in the Steam Workshop.
+
 ## Start making your own mod
 
 See [make your own mod](doc/howto/make_your_own_mod.md).
