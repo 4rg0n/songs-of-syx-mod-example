@@ -245,6 +245,7 @@ See [doc/index.md](doc/README).
 ## Other Modding Resources
 
 * [Discord](https://discord.com/eacfCuE)
+* [Steam Workshop Manager / Uploader](https://github.com/VizardAlpha/WorkshopManager/releases)
 * [Syx Modding Handbook](https://bendigeidfran.github.io/Syx-Modding-Handbook/)
 * [Syx Toolkit](https://github.com/Bendigeidfran/Syx-Toolkit-Source/releases)
 * [Syx Portrait Previewer](https://bendigeidfran.github.io/Syx-Portrait-Previewer/)
