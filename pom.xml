@@ -62,6 +62,17 @@
             </dependencies>
         </profile>
         <profile>
+            <id>polyphon</id>
+            <dependencies>
+                <dependency>
+                    <groupId>io.github.vizardalpha</groupId>
+                    <artifactId>polyphon-api</artifactId>
+                    <version>${polyphon.version}</version>
+                    <scope>provided</scope>
+                </dependency>
+            </dependencies>
+        </profile>
+        <profile>
             <id>mods-uploader</id>
             <build>
                 <plugins>
@@ -136,7 +147,7 @@
            * Maven is then able to find and resolve the new Songs of Syx code
         -->
         <game.version.major>71</game.version.major>
-        <game.version.minor>44</game.version.minor>
+        <game.version.minor>92</game.version.minor>
 
         <!-- Build settings -->
         <game.version.directory>V${game.version.major}</game.version.directory>
@@ -161,6 +172,8 @@
         <lombok.version>1.18.46</lombok.version>
         <!-- Mod SDK (this only applies when "mod-sdk" profile is enabled) -->
         <mod.sdk.version>0.1.5</mod.sdk.version>
+        <!-- Polyphon mixin engine (this only applies when "polyphon" profile is enabled) -->
+        <polyphon.version>0.4.0</polyphon.version>
 
         <!-- Build plugin versions -->
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
@@ -330,7 +343,7 @@
                             <version>${game.version.major}.${game.version.minor}</version>
                             <packaging>jar</packaging>
                             <classifier>sources</classifier>
-                            <file>${game.install.directory}/info/${game.jar.source.name}</file>
+                            <file>${game.install.directory}/info/source/${game.jar.source.name}</file>
                             <generatePom>false</generatePom>
                         </configuration>
                     </execution>

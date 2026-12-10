@@ -1,4 +1,4 @@
-# Songs of Syx Modding Guide and Template for V71.44
+# Songs of Syx Modding Guide and Template for V71.92
 
 :information_source: Unstable [V71.92](https://github.com/4rg0n/songs-of-syx-mod-example/tree/feature/V71_92) version.
 
@@ -31,6 +31,8 @@ You will need a **Java 21 JDK** for developing.
 * [Mod SDK (Optional)](#mod-sdk-optional)
   * [Code](https://github.com/4rg0n/songs-of-syx-mod-more-options/tree/main/mod-sdk)
   * [Documentation](https://github.com/4rg0n/songs-of-syx-mod-more-options/tree/main/mod-sdk/src/main/java/com/github/argon/sos/mod/sdk#mod-sdk)
+* [Polyphon (Optional)](#polyphon-optional)
+  * [Documentation](https://polyphon-docs.vercel.app/)
 * [Init Config Files Documentation](doc/config/README.md)
   * [General](doc/config/general.md)
   * [Animals](doc/config/animal.md)
@@ -131,6 +133,20 @@ Here you can find the [code](https://github.com/4rg0n/songs-of-syx-mod-more-opti
 :information_source: Be sure to add the [Mod SDK](https://steamcommunity.com/sharedfiles/filedetails/?id=3331182511) as dependency to your mod in the Steam Workshop.
 
 See [Mod SDK Setup](doc/howto/mod_sdk_setup.md)
+
+## Polyphon (Optional)
+
+A game-agnostic mixin engine for the JVM, in the spirit of [Harmony](https://github.com/pardeike/Harmony) (.NET) and [SpongePowered](https://github.com/SpongePowered/Mixin) Mixin.
+
+Polyphon lets any number of independent mods inject code into the same methods of a host application without conflicting. 
+Classpath shadowing and whole-class replacement keep a single silent winner; 
+Polyphon runs every mod's handlers in one ordered chain, and contains each of them so a faulty mod never breaks the others or the host.
+
+To enable it, you have to enable the `polyphon` maven profile.
+
+:information_source: Be sure to add the [Polyphon](https://steamcommunity.com/sharedfiles/filedetails/?id=3777203913) as dependency to your mod in the Steam Workshop.
+
+See [Polyphon Documentation](https://polyphon-docs.vercel.app/)
 
 ## Start making your own mod
 
