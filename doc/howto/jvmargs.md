@@ -1,17 +1,6 @@
 # Passing JVM Arguments
 
-## Via a File
-
-You can place a file called `jvmargs-launcher.txt` next to the `SongsOfSyx.exe` executable.
-There you can add options for the Java Virtual Machine like:
-
-```
--Xms1024m
--Xmx8192m
-```
-
-This would increase the available memory to 8GB. 
-See the [official documentation](https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html) for all available options.
+See the [official documentation](https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html) for available arguments.
 
 ## Via a Command Line
 
