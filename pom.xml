@@ -281,7 +281,12 @@
                         <configuration>
                             <artifactSet>
                                 <excludes>
+                                    <!-- we don't want the game files in the mod -->
                                     <exclude>com.songsofsyx:*</exclude>
+                                    <!-- polyphon is its own mod players have to use -->
+                                    <exclude>io.github.vizardalpha:polyphon-api</exclude>
+                                    <!-- Mod SDK is its own mod players have to use -->
+                                    <exclude>io.github.4rg0n:sos-mod-sdk</exclude>
                                 </excludes>
                             </artifactSet>
                             <createDependencyReducedPom>false</createDependencyReducedPom>
